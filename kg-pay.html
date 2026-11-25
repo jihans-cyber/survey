@@ -94,6 +94,7 @@
     <div class="count" id="count"></div>
 
     <form id="survey" novalidate>
+      <input type="hidden" name="survey" value="kg">
       <!-- 0: 개인정보 제3자 제공 동의 (필수 선택) -->
       <section class="step" data-step="0" data-id="consent" data-cond="always">
         <div class="qno"><span class="req">*</span>동의</div>
@@ -173,7 +174,7 @@
 
   <script>
     // 응답 수집: Google Apps Script 웹 앱 주소를 넣으면 응답이 시트에 한 줄씩 쌓입니다. 비워두면 전송하지 않습니다.
-    const SUBMIT_ENDPOINT = "";
+    const SUBMIT_ENDPOINT = "https://script.google.com/macros/s/AKfycbyme9Zi7D5v-tqogPlmoaCxy7umP91xDpfvDRH6LJFknFLrREBM-m1eSk9zeLnUXMtk/exec";
 
     const form = document.getElementById("survey");
     const allSteps = Array.from(form.querySelectorAll(".step"));
